@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cataug/RIFT"><img src="https://img.shields.io/badge/GitHub-cataug%2FRIFT-181717?logo=github" alt="GitHub"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/status-research%20artifact-6f42c1" alt="Status">
   <img src="https://img.shields.io/badge/models-Qwen3%20%7C%20Mistral-orange" alt="Models">
