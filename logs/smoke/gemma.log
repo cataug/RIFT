@@ -1,0 +1,77 @@
+========================================================================
+kind=gemma
+model=/home/tahiti/RIFT/models/Gemma-3-12B-it
+python=/home/tahiti/Forensics/.venv_forensics/bin/python
+torch=2.6.0+cu124
+transformers=5.12.0
+CUDA_VISIBLE_DEVICES=0
+[BEFORE] GPU=NVIDIA A100-PCIE-40GB free=38.95 GiB total=39.38 GiB
+Loading weights: 0it [00:00, ?it/s]Loading weights: 0it [00:00, ?it/s]
+[transformers] This checkpoint seem corrupted. The tied weights mapping for this model specifies to tie model.embed_tokens.weight to lm_head.weight, but both are absent from the checkpoint, and we could not find another related tied weight for those keys
+[transformers] [1mGemma3ForCausalLM LOAD REPORT[0m from: /home/tahiti/RIFT/models/Gemma-3-12B-it
+Key                                                                         | Status     | 
+----------------------------------------------------------------------------+------------+-
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.v_proj.bias     | UNEXPECTED | 
+language_model.model.layers.{0...47}.mlp.gate_proj.weight                   | UNEXPECTED | 
+language_model.model.layers.{0...47}.input_layernorm.weight                 | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.out_proj.weight | UNEXPECTED | 
+language_model.model.layers.{0...47}.mlp.down_proj.weight                   | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.layer_norm2.bias          | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.q_proj.weight   | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.q_proj.weight                | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.k_norm.weight                | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.o_proj.weight                | UNEXPECTED | 
+language_model.model.embed_tokens.weight                                    | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.mlp.fc1.bias              | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.k_proj.weight   | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.layer_norm1.weight        | UNEXPECTED | 
+language_model.model.layers.{0...47}.mlp.up_proj.weight                     | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.k_proj.bias     | UNEXPECTED | 
+language_model.model.layers.{0...47}.pre_feedforward_layernorm.weight       | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.k_proj.weight                | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.q_norm.weight                | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.mlp.fc1.weight            | UNEXPECTED | 
+language_model.model.layers.{0...47}.post_attention_layernorm.weight        | UNEXPECTED | 
+language_model.model.layers.{0...47}.post_feedforward_layernorm.weight      | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.q_proj.bias     | UNEXPECTED | 
+language_model.model.layers.{0...47}.self_attn.v_proj.weight                | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.out_proj.bias   | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.self_attn.v_proj.weight   | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.mlp.fc2.bias              | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.mlp.fc2.weight            | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.layer_norm1.bias          | UNEXPECTED | 
+vision_tower.vision_model.encoder.layers.{0...26}.layer_norm2.weight        | UNEXPECTED | 
+multi_modal_projector.mm_soft_emb_norm.weight                               | UNEXPECTED | 
+vision_tower.vision_model.post_layernorm.weight                             | UNEXPECTED | 
+vision_tower.vision_model.embeddings.patch_embedding.weight                 | UNEXPECTED | 
+vision_tower.vision_model.post_layernorm.bias                               | UNEXPECTED | 
+vision_tower.vision_model.embeddings.position_embedding.weight              | UNEXPECTED | 
+multi_modal_projector.mm_input_projection_weight                            | UNEXPECTED | 
+vision_tower.vision_model.embeddings.patch_embedding.bias                   | UNEXPECTED | 
+language_model.model.norm.weight                                            | UNEXPECTED | 
+model.layers.{0...47}.post_attention_layernorm.weight                       | MISSING    | 
+model.layers.{0...47}.self_attn.q_proj.weight                               | MISSING    | 
+model.layers.{0...47}.mlp.up_proj.weight                                    | MISSING    | 
+model.layers.{0...47}.input_layernorm.weight                                | MISSING    | 
+model.layers.{0...47}.self_attn.o_proj.weight                               | MISSING    | 
+model.layers.{0...47}.mlp.down_proj.weight                                  | MISSING    | 
+model.layers.{0...47}.mlp.gate_proj.weight                                  | MISSING    | 
+model.layers.{0...47}.pre_feedforward_layernorm.weight                      | MISSING    | 
+model.layers.{0...47}.self_attn.q_norm.weight                               | MISSING    | 
+model.layers.{0...47}.self_attn.k_norm.weight                               | MISSING    | 
+model.layers.{0...47}.post_feedforward_layernorm.weight                     | MISSING    | 
+lm_head.weight                                                              | MISSING    | 
+model.layers.{0...47}.self_attn.k_proj.weight                               | MISSING    | 
+model.layers.{0...47}.self_attn.v_proj.weight                               | MISSING    | 
+model.embed_tokens.weight                                                   | MISSING    | 
+model.norm.weight                                                           | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[LOADED] GPU=NVIDIA A100-PCIE-40GB free=16.95 GiB total=39.38 GiB
+[LOAD_TIME] 2.66 s
+[OUTPUT] 
+[GEN_TIME] 2.54 s
+[SMOKE_OK]
+[AFTER] GPU=NVIDIA A100-PCIE-40GB free=38.84 GiB total=39.38 GiB

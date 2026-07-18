@@ -1,0 +1,34 @@
+RIFT PLOTS_WOW
+
+Figures:
+- 01_data_retention_funnel.pdf
+- 02_dataset_composition_complete.pdf
+- 03_label_balance_complete.pdf
+- 04_response_length_trajectory.pdf
+- 05_revision_magnitude_by_label.pdf
+- 06_qwen3_8b_trajectory_scatter.pdf
+- 07_mistral_7b_trajectory_scatter.pdf
+- 08_stochastic_diversity.pdf
+- 09_no_critique_ablation.pdf
+- 10_alternative_prompt_sensitivity.pdf
+- 11_third_round_stabilization.pdf
+- 12_endpoint_path_efficiency.pdf
+
+Tables:
+- alternative_prompt_metrics.csv
+- common_complete_trajectory_metrics.csv
+- coverage_summary.csv
+- figure_statistics_summary.csv
+- main_complete_trajectory_metrics.csv
+- no_critique_ablation_metrics.csv
+- stochastic_diversity_metrics.csv
+- third_round_stabilization_metrics.csv
+
+Core counts:
+- Qwen complete two-round: 1099
+- Mistral complete two-round: 1428
+- Common complete examples: 827
+- Qwen stochastic groups: 460
+- Mistral stochastic groups: 460
+- Qwen third-round complete: 292
+- Mistral third-round complete: 328

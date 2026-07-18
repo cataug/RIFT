@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "target_part_size_bytes": 83886080,
+  "files": [
+    {
+      "original_path": "data/manifests/halueval_full.csv",
+      "format": "csv",
+      "original_size_bytes": 327844052,
+      "original_sha256": "6242fbdda22d3b2ccff99139d2ab0ed0d64542c6cc5b0d41354b1121a203d6e8",
+      "csv_header_repeated": true,
+      "part_count": 4,
+      "parts": [
+        {
+          "path": "data/manifests/chunks/halueval_full_csv/part_0001.csv",
+          "size_bytes": 83884263,
+          "sha256": "ac7634960737c7e88e8527056eb46dd37f7f5248c3f29ac71cd727115fbc488e",
+          "records": 50808
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_csv/part_0002.csv",
+          "size_bytes": 83880758,
+          "sha256": "c451258e170d17b2dc5e90e0fb964e8c3c2bcb7092983c9df8d51f26b10beca4",
+          "records": 33381
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_csv/part_0003.csv",
+          "size_bytes": 83884527,
+          "sha256": "2ead1f0eafd08f4a78b4bdf3ea8ec523a1e490d1713074c68619eb3bb783415b",
+          "records": 25038
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_csv/part_0004.csv",
+          "size_bytes": 76195107,
+          "sha256": "61fc504e1ca6ba2ede0735970be13618a2f56c4137d42e6da6ffcdefb2b5e9e5",
+          "records": 51106
+        }
+      ]
+    },
+    {
+      "original_path": "data/manifests/halueval_full.jsonl",
+      "format": "jsonl",
+      "original_size_bytes": 346524528,
+      "original_sha256": "633ce708eba3093a743dbbf20a8251b45ffc90c26c4ec60d85a8adbc8bc59bd9",
+      "csv_header_repeated": false,
+      "part_count": 5,
+      "parts": [
+        {
+          "path": "data/manifests/chunks/halueval_full_jsonl/part_0001.jsonl",
+          "size_bytes": 83879747,
+          "sha256": "dda538c030a3623032232c1fc5a722ddd0738b812ca446599feb3cc1ee17d138",
+          "records": 41467
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_jsonl/part_0002.jsonl",
+          "size_bytes": 83872053,
+          "sha256": "36d56630eb2520ea92ba225e4afce010da8fe6c979e2a254c209c0999859f12a",
+          "records": 7340
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_jsonl/part_0003.jsonl",
+          "size_bytes": 83880526,
+          "sha256": "1b7a5b29c559aa3ca7c944d33dff1b3baf77f911611cf741c0da9aa34b689b02",
+          "records": 5540
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_jsonl/part_0004.jsonl",
+          "size_bytes": 83882604,
+          "sha256": "500d0d96672de58a0d86782cd668eabce86b37ddafe49a834f61402c65766219",
+          "records": 5454
+        },
+        {
+          "path": "data/manifests/chunks/halueval_full_jsonl/part_0005.jsonl",
+          "size_bytes": 11009598,
+          "sha256": "1bb586ca50d3529ca3f16bf0ad50f4f9eaa20a624ebe9a1199cff3d75e31d16e",
+          "records": 4706
+        }
+      ]
+    },
+    {
+      "original_path": "data/manifests/ragtruth_full.csv",
+      "format": "csv",
+      "original_size_bytes": 203085168,
+      "original_sha256": "23d13a07d24a0e2750332d2dcb44f31d3aa694cba957efa04cc9f471984202ca",
+      "csv_header_repeated": true,
+      "part_count": 3,
+      "parts": [
+        {
+          "path": "data/manifests/chunks/ragtruth_full_csv/part_0001.csv",
+          "size_bytes": 83885986,
+          "sha256": "ed623a5ab39d447bcc982cf016c7bcfd6290e444932aeffcbdf34bfb51eb5877",
+          "records": 73872
+        },
+        {
+          "path": "data/manifests/chunks/ragtruth_full_csv/part_0002.csv",
+          "size_bytes": 83886058,
+          "sha256": "44cf2ec7bfce1b62549148ea65ac7606c9d38bbea9fd45764a0675a2f3252612",
+          "records": 58288
+        },
+        {
+          "path": "data/manifests/chunks/ragtruth_full_csv/part_0003.csv",
+          "size_bytes": 35313526,
+          "sha256": "5443dc734ae833d62e684823ca71666d2e52b71217c6ca729a13fad56d1dfb5a",
+          "records": 75808
+        }
+      ]
+    },
+    {
+      "original_path": "data/manifests/ragtruth_full.jsonl",
+      "format": "jsonl",
+      "original_size_bytes": 208906559,
+      "original_sha256": "b48ddcd3301d5c807eae80ba1eecd9006607c9231e9d524f74cfe84c352035fc",
+      "csv_header_repeated": false,
+      "part_count": 3,
+      "parts": [
+        {
+          "path": "data/manifests/chunks/ragtruth_full_jsonl/part_0001.jsonl",
+          "size_bytes": 83885610,
+          "sha256": "98ad4b182155076b0133d5155524e682752c077085d12028fc1051f02bb7790d",
+          "records": 5599
+        },
+        {
+          "path": "data/manifests/chunks/ragtruth_full_jsonl/part_0002.jsonl",
+          "size_bytes": 83883273,
+          "sha256": "34c27558e994fb1f37628841f75715bc877e95d09faff12d54f9dccc8fe37cec",
+          "records": 6850
+        },
+        {
+          "path": "data/manifests/chunks/ragtruth_full_jsonl/part_0003.jsonl",
+          "size_bytes": 41137676,
+          "sha256": "f4f5f47a46dad9cfeb557a0acec68faf2bd3d7168757d929b32735dfe8ba5486",
+          "records": 5341
+        }
+      ]
+    }
+  ]
+}

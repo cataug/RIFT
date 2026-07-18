@@ -1,0 +1,25 @@
+RIFT DATA MANIFEST AUDIT
+seed: 42
+
+HaluEval qa raw records: 10000
+HaluEval dialogue raw records: 10000
+HaluEval summarization raw records: 10000
+HaluEval general raw records: 4507
+HaluEval general invalid/unrecognized labels: 0
+
+RAGTruth responses: 17790
+RAGTruth sources: 2965
+RAGTruth responses missing source: 0
+RAGTruth checked annotated spans: 14289
+RAGTruth invalid span offsets/text: 0
+
+SelfCheckGPT WikiBio raw records: 238
+
+HaluEval full rows: 64507
+HaluEval paper rows: 1000
+RAGTruth full rows: 17790
+RAGTruth paper rows: 1000
+WikiBio rows: 238
+Combined paper rows: 2238
+Duplicate example IDs: 0
+Missing required fields: {}

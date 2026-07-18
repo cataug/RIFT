@@ -1,0 +1,6 @@
+experiment,jobs_per_model,calls_per_model,models,total_calls
+main,2238,4476,3,13428
+stochastic,460,1380,3,4140
+third_round,460,460,3,1380
+no_critique,460,460,3,1380
+alternative_prompt,460,920,3,2760

@@ -1,0 +1,30 @@
+RIFT GENERATION PLAN AUDIT
+seed: 42
+
+main manifest rows: 2238
+auxiliary subset rows: 460
+job rows per model: 4078
+generation calls per model: 7696
+number of models: 3
+total generation calls: 23088
+
+EXPECTED TOTAL: 23088
+MATCH: True
+
+AUXILIARY SUBSET DISTRIBUTION
+HaluEval	dialogue	label=0	n=20
+HaluEval	dialogue	label=1	n=20
+HaluEval	general	label=0	n=20
+HaluEval	general	label=1	n=20
+HaluEval	qa	label=0	n=20
+HaluEval	qa	label=1	n=20
+HaluEval	summarization	label=0	n=20
+HaluEval	summarization	label=1	n=20
+RAGTruth	data2txt	label=0	n=25
+RAGTruth	data2txt	label=1	n=25
+RAGTruth	qa	label=0	n=25
+RAGTruth	qa	label=1	n=25
+RAGTruth	summary	label=0	n=25
+RAGTruth	summary	label=1	n=25
+SelfCheckGPT_WikiBio	biography	label=0	n=12
+SelfCheckGPT_WikiBio	biography	label=1	n=138

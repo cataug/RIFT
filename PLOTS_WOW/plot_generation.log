@@ -1,0 +1,35 @@
+/home/tahiti/.local/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+[SAVED] 01_data_retention_funnel.png
+[SAVED] 01_data_retention_funnel.pdf
+[SAVED] 02_dataset_composition_complete.png
+[SAVED] 02_dataset_composition_complete.pdf
+[SAVED] 03_label_balance_complete.png
+[SAVED] 03_label_balance_complete.pdf
+[SAVED] 04_response_length_trajectory.png
+[SAVED] 04_response_length_trajectory.pdf
+[SAVED] 05_revision_magnitude_by_label.png
+[SAVED] 05_revision_magnitude_by_label.pdf
+[SAVED] 06_qwen3_8b_trajectory_scatter.png
+[SAVED] 06_qwen3_8b_trajectory_scatter.pdf
+[SAVED] 07_mistral_7b_trajectory_scatter.png
+[SAVED] 07_mistral_7b_trajectory_scatter.pdf
+[SAVED] 08_stochastic_diversity.png
+[SAVED] 08_stochastic_diversity.pdf
+[SAVED] 09_no_critique_ablation.png
+[SAVED] 09_no_critique_ablation.pdf
+[SAVED] 10_alternative_prompt_sensitivity.png
+[SAVED] 10_alternative_prompt_sensitivity.pdf
+[SAVED] 11_third_round_stabilization.png
+[SAVED] 11_third_round_stabilization.pdf
+[SAVED] 12_endpoint_path_efficiency.png
+[SAVED] 12_endpoint_path_efficiency.pdf
+
+================================================================================
+PLOTS_WOW COMPLETE
+================================================================================
+Figures: /home/tahiti/RIFT/PLOTS_WOW/figures
+Tables:  /home/tahiti/RIFT/PLOTS_WOW/tables
+Manifest: /home/tahiti/RIFT/PLOTS_WOW/FIGURE_MANIFEST.txt

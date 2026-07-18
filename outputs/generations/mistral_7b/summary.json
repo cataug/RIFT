@@ -1,0 +1,20 @@
+{
+  "model_key": "mistral_7b",
+  "model_name": "Mistral-7B-Instruct-v0.3",
+  "updated_at": "2026-07-16T20:35:28.481601+00:00",
+  "planned_calls": 7696,
+  "completed_unique_calls": 7696,
+  "remaining_calls": 0,
+  "complete": true,
+  "new_successes_this_run": 7696,
+  "new_failures_this_run": 0,
+  "calls_by_experiment": {
+    "main": 4476,
+    "stochastic": 1380,
+    "third_round": 460,
+    "no_critique": 460,
+    "alternative_prompt": 920
+  },
+  "calls_path": "/home/tahiti/RIFT/outputs/generations/mistral_7b/calls.jsonl",
+  "failures_path": "/home/tahiti/RIFT/outputs/generations/mistral_7b/failures.jsonl"
+}

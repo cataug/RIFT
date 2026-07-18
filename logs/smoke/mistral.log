@@ -1,0 +1,15 @@
+========================================================================
+kind=mistral
+model=/home/tahiti/RIFT/models/Mistral-7B-Instruct-v0.3
+python=/home/tahiti/Malashin_Projects/.venv_a100/bin/python
+torch=2.6.0+cu124
+transformers=4.46.3
+CUDA_VISIBLE_DEVICES=0
+[BEFORE] GPU=NVIDIA A100-PCIE-40GB free=38.95 GiB total=39.38 GiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:07,  3.88s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:07<00:03,  3.90s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.89s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.89s/it]
+[LOADED] GPU=NVIDIA A100-PCIE-40GB free=9.75 GiB total=39.38 GiB
+[LOAD_TIME] 13.40 s
+[OUTPUT] Paris is not the capital of France; it's Paris. The capital is actually Paris, but it's often confused with the city itself. The administrative
+[GEN_TIME] 1.60 s
+[SMOKE_OK]
+[AFTER] GPU=NVIDIA A100-PCIE-40GB free=23.07 GiB total=39.38 GiB

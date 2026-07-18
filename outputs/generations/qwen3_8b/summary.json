@@ -1,0 +1,20 @@
+{
+  "model_key": "qwen3_8b",
+  "model_name": "Qwen3-8B",
+  "updated_at": "2026-07-16T20:26:15.472812+00:00",
+  "planned_calls": 7696,
+  "completed_unique_calls": 7696,
+  "remaining_calls": 0,
+  "complete": true,
+  "new_successes_this_run": 7696,
+  "new_failures_this_run": 0,
+  "calls_by_experiment": {
+    "main": 4476,
+    "stochastic": 1380,
+    "third_round": 460,
+    "no_critique": 460,
+    "alternative_prompt": 920
+  },
+  "calls_path": "/home/tahiti/RIFT/outputs/generations/qwen3_8b/calls.jsonl",
+  "failures_path": "/home/tahiti/RIFT/outputs/generations/qwen3_8b/failures.jsonl"
+}

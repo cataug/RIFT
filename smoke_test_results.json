@@ -1,0 +1,20 @@
+[
+  {
+    "model": "Qwen3-8B",
+    "path": "/home/tahiti/RIFT/models/Qwen3-8B",
+    "success": false,
+    "error": "ValueError: The checkpoint you are trying to load has model type `qwen3` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.\n\nYou can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`"
+  },
+  {
+    "model": "Mistral-7B-Instruct-v0.3",
+    "path": "/home/tahiti/RIFT/models/Mistral-7B-Instruct-v0.3",
+    "success": false,
+    "error": "ImportError: \n requires the protobuf library but it was not found in your environment. Checkout the instructions on the\ninstallation page of its repo: https://github.com/protocolbuffers/protobuf/tree/master/python#installation and follow the ones\nthat match your environment. Please note that you may need to restart your runtime after installation.\n"
+  },
+  {
+    "model": "Gemma-3-12B-it",
+    "path": "/home/tahiti/RIFT/models/Gemma-3-12B-it",
+    "success": false,
+    "error": "RuntimeError: Installed Transformers does not contain Gemma3ForConditionalGeneration. Gemma 3 needs a newer Transformers version."
+  }
+]

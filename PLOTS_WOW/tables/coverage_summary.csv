@@ -1,0 +1,3 @@
+model,planned,usable_round_1,clean_two_round,complete_two_round,complete_retention_rate
+Qwen3-8B,2238,2229,1424,1099,0.49106344950848974
+Mistral-7B,2238,2225,1743,1428,0.6380697050938338
